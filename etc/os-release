@@ -1,0 +1,14 @@
+NAME="PatiOS"
+VERSION="3.0 (Watermelon)"
+ID=patios
+ID_LIKE=linux
+VERSION_ID="3.0"
+PRETTY_NAME="PatiOS 3.0 (Watermelon)"
+VARIANT="IoT"
+VARIANT_ID=iot
+HOME_URL="https://github.com/mehmetdemir-tr/PatiOS"
+SUPPORT_URL="https://github.com/mehmetdemir-tr/PatiOS/issues"
+BUG_REPORT_URL="https://github.com/mehmetdemir-tr/PatiOS/issues"
+CPE_NAME="cpe:/o:patios:patios:3.0"
+LOGO=patios
+BUILD_ID="20261210"
